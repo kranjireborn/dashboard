@@ -92,5 +92,13 @@
       &times;
     </button>
   </div>
+ <script>
+    window.addEventListener('message', function(e) {
+      if (e && e.data && e.data.type === 'HIDE_FALLBACK_BAR') {
+        var bar = document.getElementById('fallbackBar');
+        if (bar) bar.style.display = 'none';
+      }
+    });
+  </script>
 </body>
 </html>
